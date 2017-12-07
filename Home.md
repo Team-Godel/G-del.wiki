@@ -1,1 +1,1 @@
-Welcome to the G-del wiki!
+Welcome to the Gödel wiki!
